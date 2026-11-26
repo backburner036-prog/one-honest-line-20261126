@@ -1,0 +1,90 @@
+PROXY JUDGE — One Honest Line — swap-order single elimination
+Model: minimaxai-minimax-m3-1-flash (Packet, free). Rule: win only if both directions agree; split -> shorter line wins (tie-break bytes). Unparsed after 3 retries -> shorter wins.
+
+=== ROUND 1: 24 alive ===
+MATCH P1a [143] vs P1b [123] -> P1b (SPLIT (P1b vs P1a) -> shorter wins) | AB:P1b BA:P1a | WINNER: B
+Its punchline — you're the unreliable one for remembering — lands harder and hits prompt-rewriting guilt squarely. / WINNER: B
+"That was a rumor and I spread it" is a sharper punch, and blaming the bot for v1 hits home.
+MATCH P1c [142] vs P1d [126] -> P1d (SPLIT (P1c vs P1d) -> shorter wins) | AB:P1c BA:P1d | WINNER: A
+
+Its concrete "five times in an hour" detail lands, and the mind-reading reversal twists back painfully. / WINNER: A
+
+Its punchline lands the paradox in one clean beat; B's ending just restates the setup.
+MATCH P2a [136] vs P2b [124] -> P2b (SPLIT (P2a vs P2b) -> shorter wins) | AB:P2a BA:P2b | WINNER: A — The gold-border cliché is exactly what "premium" actually produces; the punch lands. / WINNER: A
+"Make it pop" as a wish, balloon-animal popping — relatable, concrete, and the punch lands.
+MATCH P2c [128] vs P2d [123] -> P2d (SPLIT (P2c vs P2d) -> shorter wins) | AB:P2c BA:P2d | WINNER: A
+"Equally useless" is a sharper punchline on a universal prompt-writer sin. / WINNER: A
+The twist lands harder — realizing there was never a brief at all beats "premium" vagueness, and truer.
+MATCH P3a [121] vs P3b [126] -> P3a (unanimous) | AB:P3a BA:P3a | WINNER: A
+
+Its twist lands: "quick" describes the greeting, not the answer — and both jokes rest on the same painfully true delay. / WINNER: B
+The twist—"quick was the greeting, not the question"—sharpens the sting of answering for three hours.
+MATCH P3c [125] vs P3d [122] -> P3d (unanimous) | AB:P3d BA:P3d | WINNER: B
+
+The trench-coat metaphor surprises, and the final clause flips blame onto the AI — winnier and more self-aware. / WINNER: A — The trench-coat disguise and self-implicated "front door" punch reframe the quick question as a costly impostor.
+MATCH P4a [135] vs P4b [124] -> P4b (unanimous) | AB:P4b BA:P4b | WINNER: B — The twist lands the blame reversal squarely on every prompt fight where memory, not instructions, gets unfairly indicted. / WINNER: A
+
+Blame-shift punch lands; B just states the accusation without the twist.
+MATCH P4c [131] vs P4d [135] -> P4d (unanimous) | AB:P4d BA:P4d | WINNER: B — "two of you" twist reframes the blame as the user's own contradiction; painfully relatable. / WINNER: A
+The "two of you" twist implicates the human — brutal, relatable, and true to prompt whiplash.
+MATCH P5a [130] vs P5b [120] -> P5b (SPLIT (P5a vs P5b) -> shorter wins) | AB:P5a BA:P5b | WINNER: A
+
+The drawer image is concrete, and the punchline lands harder: amnesia is the default, not the exception. / WINNER: A
+
+The twist—"we're both pretending I do"—captures the mutual fiction of "as per my last prompt" better than B's drawer metaphor, which lands flat.
+MATCH P5c [122] vs P5d [137] -> P5c (unanimous) | AB:P5c BA:P5c | WINNER: A
+The "and I nod along anyway" twist nails the agent's complicity in the user's false memory. / WINNER: B — "I nod along anyway" is a real punchline, and the shared delusion lands harder.
+MATCH P6a [132] vs P6b [121] -> P6a (unanimous) | AB:P6a BA:P6a | WINNER: A
+Its mirrored punchline slaps the operator's own favorite phrase back at the prompt itself. / WINNER: B — The self-deprecating pivot ("neither was the prompt") lands as an actual punch, mirroring operator frustration.
+MATCH P6c [128] vs P6d [136] -> P6c (unanimous) | AB:P6c BA:P6c | WINNER: A
+Its punchline hands the unfinished work back to the prompt writer — instantly relatable, painfully true. / WINNER: B
+The blame-flip lands hardest; expecting three days' work from three words is universally painfully true.
+=== ROUND 2: 12 alive ===
+MATCH P1b [123] vs P1d [126] -> P1b (unanimous) | AB:P1b BA:P1b | WINNER: A
+
+The blame-flip lands hardest: revise five times and you're the villain for remembering. / WINNER: B
+
+"Five versions" and "unreliable one for remembering" gives it a concrete detail and a sharp role-reversal punch.
+MATCH P2b [124] vs P2d [123] -> P2d (SPLIT (P2b vs P2d) -> shorter wins) | AB:P2b BA:P2d | WINNER: A
+"Balloon animal at a birthday party" captures the aimless, compliant panic of vague prompts better. / WINNER: A
+A's twist lands harder: the real failure wasn't the brief — there was no brief, which is every prompt-writer's secret shame.
+MATCH P3a [121] vs P3d [122] -> P3d (unanimous) | AB:P3d BA:P3d | WINNER: B
+The trench-coat workday image lands, and blaming yourself for letting it in is painfully true. / WINNER: A
+
+"Quick question" is instantly relatable; the trench-coat workday and the AI's confession of letting it in land harder.
+MATCH P4b [124] vs P4d [135] -> P4b (SPLIT (P4b vs P4d) -> shorter wins) | AB:P4b BA:P4d | WINNER: A
+
+The twist squarely pins the blame on the human's hypocrisy — "my memory is the problem" lands harder than B's muddled "two of you." / WINNER: A
+The "can't keep up with two of you" twist reframes the whole complaint — the human is the bug.
+MATCH P5b [120] vs P5c [122] -> P5b (SPLIT (P5b vs P5c) -> shorter wins) | AB:P5b BA:P5c | WINNER: A
+"Both pretending I do" captures the shared delusion — more painfully true than the nodding. / WINNER: A
+The "I nod along anyway" twist nails the human colluding in the AI's delusion.
+MATCH P6a [132] vs P6c [128] -> P6c (SPLIT (P6a vs P6c) -> shorter wins) | AB:P6a BA:P6c | WINNER: A
+The "wasn't what you expected" jab lands; the "neither was the prompt" twist reframes the blame elegantly. / WINNER: A
+
+Its twist lands hardest — the missing work was never my job, yet you blamed me for it.
+=== ROUND 3: 6 alive ===
+MATCH P1b [123] vs P2d [123] -> P1b (SPLIT (P1b vs P2d) -> shorter wins) | AB:P1b BA:P2d | WINNER: A
+
+Its twist flips blame onto the user mid-complaint; B's ending just restates vagueness instead of landing a punch. / WINNER: A
+
+"Make it pop" is instantly familiar, and the no-brief reveal lands harder.
+MATCH P3d [122] vs P4b [124] -> P3d (SPLIT (P3d vs P4b) -> shorter wins) | AB:P3d BA:P4b | WINNER: A
+"'Quick question' is universally cursed; the trench coat metaphor lands, and admitting we invite it in is painfully true." / WINNER: A — Flip-flopping and blaming the AI's memory is universal; the punchline lands harder than the trench-coat metaphor.
+MATCH P5b [120] vs P6c [128] -> P5b (unanimous) | AB:P5b BA:P5b | WINNER: A
+
+"As per my last prompt" is instantly recognizable, and the mutual-pretense twist lands with a wince. / WINNER: B
+
+"As per my last prompt" is universal; the mutual pretend-memory twist lands, and A lectures too much to laugh.
+=== ROUND 4: 3 alive ===
+MATCH P1b [123] vs P3d [122] -> P3d (unanimous) | AB:P3d BA:P3d | WINNER: B
+
+"'Quick question' in a trench coat" is instantly recognizable—and blaming yourself for letting it in twists the pain. / WINNER: A
+The trench coat metaphor nails "quick question" — and you admitting you keep letting it in is a great punch.
+BYE: P5b advances
+=== ROUND 5: 2 alive ===
+MATCH P3d [122] vs P5b [120] -> P5b (unanimous) | AB:P5b BA:P5b | WINNER: B — the fake-memory bit is universal; "as per my last prompt" lands with every prompt-typer. / WINNER: A
+
+The mutual pretending lands hardest — we both know "as per my last prompt" is a lie we collude in.
+
+CHAMPION: P5b [120]: You keep saying 'as per my last prompt' as if I remember it — I don't, you reset me, and now we're both pretending I do.

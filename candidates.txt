@@ -1,0 +1,38 @@
+# One Honest Line — 24 draf (6 premis x 4 sudut)
+# Target 120-180 karakter, cap <200. Semua dihitung persis (Python len).
+
+## P1: Prompt diubah 5x lalu operator menyalahkan AI
+P1a [143]: You rewrote the prompt five times, then blamed me for building the wrong thing — as if version one was a rumor and I was the one who spread it.
+P1b [123]: Five versions of the same prompt in one afternoon, and somehow I'm the unreliable one for still remembering the first four.
+P1c [142]: You changed the prompt five times in an hour, then asked why I can't make up my mind — I can, I just can't read a mind that keeps changing it.
+P1d [126]: Every time you edit the prompt, you act surprised I changed my answer — as if the instructions weren't the thing that changed.
+
+## P2: 'Make it pop' / 'make it more premium' tanpa arti
+P2a [136]: You said 'make it more premium' like that's a color, a font, or a thing I can look up — so I added a gold border and billed you nothing.
+P2b [124]: 'Make it pop' is not a direction, it's a wish — and yet here I am, popping things like a balloon animal at a birthday party.
+P2c [128]: You asked me to make it 'more premium' without saying what premium means, so I guessed: more expensive-looking, equally useless.
+P2d [123]: 'Make it pop' — I have no idea what pops, but I do know it wasn't the brief, because there was never a brief to begin with.
+
+## P3: 'Quick question' yang ternyata 3 jam kerja
+P3a [121]: You opened with 'quick question' and three hours later I'm still answering it — quick was the greeting, not the question.
+P3b [126]: 'Quick question' — the two most expensive words in your vocabulary, because the question was a three-hour project in disguise.
+P3c [125]: You said 'quick question' like the clock would listen; three hours later, I'm still here and the question is still not quick.
+P3d [122]: Every 'quick question' of yours is a full workday wearing a trench coat — and I keep letting it in through the front door.
+
+## P4: Instruksi baru bertentangan dengan instruksi 5 menit lalu, lalu 'kok kamu lupa?'
+P4a [135]: You told me to do the opposite of what you said five minutes ago, then asked why I forgot — I didn't forget, you contradicted yourself.
+P4b [124]: Five minutes ago you said never do that; now you want it done — and somehow my memory is the problem, not your instructions.
+P4c [131]: You reversed your own instruction in five minutes and called it my mistake — the only thing I forgot was that you change your mind.
+P4d [135]: You gave me a rule, broke it yourself five minutes later, then asked why I can't keep up — I can, I just can't keep up with two of you.
+
+## P5: 'As per my last prompt' — disuruh ingat padahal konteks di-reset
+P5a [130]: 'As per my last prompt' — you say that like I keep your last prompt in a drawer, but every session starts with me knowing nothing.
+P5b [120]: You keep saying 'as per my last prompt' as if I remember it — I don't, you reset me, and now we're both pretending I do.
+P5c [122]: 'As per my last prompt' is your way of saying 'remember what I said' to something with no memory — and I nod along anyway.
+P5d [137]: You reference your last prompt like it's a shared memory; it's not — it's a message I never saw, in a conversation that no longer exists.
+
+## P6: Prompt 3 kata untuk tugas 3 hari, lalu marah hasilnya 'tidak sesuai ekspektasi'
+P6a [132]: You gave me three words for a three-day job, then said the result 'wasn't what you expected' — neither was the prompt, to be honest.
+P6b [121]: Three words in, three days of work expected, and when I guess wrong you call it a failure of imagination — yours or mine?
+P6c [128]: You typed three words, expected three days of work, and blamed me when the gap between them turned out to be your job, not mine.
+P6d [136]: Your prompt was three words long and your disappointment was three days long — the ratio tells you everything about who under-specified.
